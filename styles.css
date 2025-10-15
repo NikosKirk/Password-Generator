@@ -1,0 +1,151 @@
+body {
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    height: 100vh;             
+    background-color: #f0f0f0;
+    margin: 0;     
+    user-select: none;          
+    -webkit-user-select: none;  
+    -moz-user-select: none;     
+    -ms-user-select: none;            
+}
+
+/* ----- Container ----- */
+#container {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    font-size: 1.4rem; 
+    font-weight: bold;
+    max-width: 350px; 
+    padding: 40px; 
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.329);
+    transform: scale(1); 
+    background-color: white;   
+}
+
+/* ----- Password Display ----- */
+#showPassword {
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #007bff;
+    outline: none;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+#showPassword:hover,
+#showPassword:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 8px #007bff;
+    transform: scale(1.02);
+}
+
+/* ----- Password Length Input ----- */
+#numbers {
+    font-size: 14px;      
+    padding: 4px 8px;    
+    width: 50px;          
+    border-radius: 6px;
+    border: 2px solid #007bff;
+    outline: none;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin-left: 8px;
+}
+
+#numbers:hover,
+#numbers:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 8px #007bff;
+    transform: scale(1.02);
+}
+
+/* Remove number input arrows */
+#numbers::-webkit-inner-spin-button,
+#numbers::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* ----- Checkboxes ----- */
+input[type="checkbox"] {
+    appearance: none; 
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #007bff;
+    border-radius: 5px;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+input[type="checkbox"]:hover {
+    box-shadow: 0 0 5px #007bff;
+}
+
+input[type="checkbox"]:checked {
+    background-color: #007bff;
+    border-color: #007bff;
+    transform: scale(1.1);
+}
+
+/* Tick / Checkmark */
+input[type="checkbox"]:checked::after {
+    content: '';
+    position: absolute;
+    left: 4px;    
+    top: 2px;    
+    width: 4px;   
+    height: 8px;  
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    transition: all 0.3s ease;
+}
+
+
+
+/* ----- Button ----- */
+#generatePasswordBtn {
+    font-size: 16px;
+    margin-top: 15px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: all 0.1s ease;
+}
+
+#generatePasswordBtn:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+#generatePasswordBtn:active {
+    background-color: #006de2;
+    transform: scale(0.95);
+}
+
+/* ----- Labels and spans ----- */
+span {
+    font-size: 18px; 
+}
+
+label {
+    font-size: 16px;
+    user-select: none;  
+    -webkit-user-select: none; 
+    -moz-user-select: none;   
+    -ms-user-select: none;     
+}
